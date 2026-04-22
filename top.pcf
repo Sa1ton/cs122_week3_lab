@@ -1,2 +1,21 @@
 set_io clk 35
 set_frequency clk 12
+
+set_io seg7[6] 27  # Segment a
+set_io seg7[5] 25  # Segment b
+set_io seg7[4] 26  # Segment c
+set_io seg7[3] 28  # Segment d
+set_io seg7[2] 32  # Segment e
+set_io seg7[1] 31  # Segment f
+set_io seg7[0] 34  # Segment g
+
+set_io dp 23  #dp
+
+set_io btn1 44 #btn1
+set_io btn2 46  #btn2
+
+
+set_io led1 39
+set_io led2 41
+
+set_io dip_switch 42
